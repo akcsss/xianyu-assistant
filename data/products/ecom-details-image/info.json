@@ -1,0 +1,13 @@
+{
+  "productKey": "ecom-details-image",
+  "titleHint": "电商详情页视觉：主图/营销图/生图提示词技能包",
+  "priceMinor": 1990,
+  "shipping": "无需邮寄",
+  "sourcePath": "F:\\all-skill-t0\\ecom-details-image-main",
+  "delivery": {
+    "type": "file_package",
+    "batchRef": "ecom-details-v1",
+    "note": "拍下后网盘发送（聊天发链接文本）"
+  },
+  "description": "【电商详情页视觉工厂】ecom-details-image 技能包\n\n商品主图平平无奇、详情页没有转化力、营销图全靠模板套？这个技能包把视觉策略、生图提示词、AI 直接出图三条能力装进你的 AI 编程助手。\n\n你说商品和卖点，AI 给你：商品主图的视觉概念与构图方向、营销创意图的提示词写作、社媒图/广告图/PDP 详情页视觉的完整方案，还能直接生成 AI 图片（支持即梦 Seedream 5.5 与 apiz 两条生图通道，按环境自动选择）。\n\n内置视觉策略方法论：不是堆特效词，而是从卖点出发的构图、光线、场景、氛围完整提示词——出图稳定可复现。\n\n适合：电商卖家、独立站运营、做详情页和主图的设计外包替代、需要快速出营销图的任何人。\n\n三步装好：放进 skills 目录、按需配置生图 CLI、对 AI 说「给我的产品做一张主图」即可。\n\n虚拟商品，拍下后网盘发送，不退不换，介意勿拍。有问题先聊，看到都会回。"
+}

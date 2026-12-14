@@ -1,0 +1,13 @@
+{
+  "productKey": "reddit-research",
+  "titleHint": "Reddit 真实用户声音：商业机会调研技能包",
+  "priceMinor": 1990,
+  "shipping": "无需邮寄",
+  "sourcePath": "F:\\all-skill-t0\\reddit-research-main",
+  "delivery": {
+    "type": "file_package",
+    "batchRef": "reddit-research-v1",
+    "note": "拍下后网盘发送（聊天发链接文本）；Arctic Shift 档案 API 免认证"
+  },
+  "description": "【Reddit 真实用户声音】商业机会调研技能包\n\n选品靠拍脑袋？看竞品只看评价页？这个技能包把 Reddit 上最真实的用户讨论变成结构化的商业情报：从 subreddit 抓取帖子与评论树，输出痛点评分卡、购买/付费/流失/退货等商业信号统计、竞品口碑矩阵，最后给你选品/进入决策报告——每一条结论都附 Reddit 原帖链接，可复算。\n\n它是一套装进主流 AI 编程助手的技能包。你说「调研 r/xxx」「某品牌在 reddit 的口碑」「这个品类值不值得做」，AI 自动抓取、提取痛点、排序评分、统计商业信号、生成决策报告。\n\n通过 Arctic Shift 档案 API 免认证采集，只读不含发帖自动化（安全合规）。适合：选品调研、市场评估、产品反馈分析、SEO 内容选题。\n\n三步装好：放进 skills 目录即可（免认证），对 AI 说「调研 r/xxx 在聊什么」。\n\n虚拟商品，拍下后网盘发送，不退不换，介意勿拍。有问题先聊，看到都会回。"
+}

@@ -27,6 +27,7 @@
 }
 ```
 
+- **打包范围铁律（2026-12-15 教训）**：zip 只含 **skill 本体目录**（源仓库的 `.claude/skills/<name>/` 内容，或根目录 SKILL.md 所在层），**不含示例素材/文档等仓库杂物**——曾有仓库整体打包出 217MB 的错误交付物。打包前核对：解包后第一层应有 SKILL.md。
 - 批次目录与 zip 本体**绝不提交 git**（.gitignore 已排除 `data/delivery/`）——那是付费内容；
 - 商品绑定：`data/products/<key>/info.json` 的 `delivery.batchRef` 指向批次；
 - 更新商品版本 = 新建 `<batchRef>-v2` 目录 + 改 info.json 指向，旧批次置 `paused`。
