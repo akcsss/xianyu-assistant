@@ -2,10 +2,17 @@
 
 > 环境：Windows + Chrome（扩展连接）+ bsk 0.6.0，protocol 2.0。命令语法以 `bsk <cmd> --help` 为准。
 
-## daemon 启动
+## 文件上传（重要修复，2026-12-14）
+
+- **前置条件**：Chrome 扩展必须开启「允许访问文件网址」（chrome://extensions → BrowserSkill → 详情 → 开关）。未开启时 `bsk upload` 三种机制（trigger 拦截/drop/selector 直赋）全部报 `-32000 "Not allowed"`，且报错不说明真实原因。
+- 根因与修复记录：BrowserSkill issues [#385](https://github.com/Tencent/BrowserSkill/issues/385)、[#415](https://github.com/Tencent/BrowserSkill/issues/415)（修复 PR：上传前检查 file URL 权限）、[#636](https://github.com/Tencent/BrowserSkill/issues/636)（错误被 control_context_invalid 掩盖）。
+- 开启权限后 `bsk upload @ref --file <路径>` 实测稳定（闲鱼商品图 ×5、创作平台封面 ×1 全部成功）；首图上传后按钮文字变化（添加首图→添加细节图），每张以新 sync 引用为准。
+
+## daemon 启动与生命周期
 
 - 部分宿主（含本会话的沙箱 Job Object）**禁止 daemon 自动拉起**：自动启动报 `cannot start an independent Windows daemon ... use bsk daemon start --foreground`。
 - 正确做法：宿主常驻后台任务（如 Bash `run_in_background`）执行 `bsk daemon start --foreground`，客户端命令全部带 `BSK_AUTO_START=0`。
+- **daemon 会空闲自退（实测多次，约 5-9 分钟无会话/连接即 exit 0），自退会关闭所有会话与任务窗口**——正在等人工操作的表单会丢。任何流程开始必须 `bsk status` 自检并按需重启；等待人工的窗口期可临时起保活循环（每 4 分钟 sync 一次），流程结束即停。
 - 启动后 `BSK_AUTO_START=0 bsk status --json` 核对 `browsers` 里目标 Chrome 实例的 `instance_id`；多浏览器时每条会话命令显式 `--browser <instance-id>`，绝不静默换浏览器。
 
 ## 会话与 tab
