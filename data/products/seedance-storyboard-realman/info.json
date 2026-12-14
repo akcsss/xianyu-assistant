@@ -1,0 +1,13 @@
+{
+  "productKey": "seedance-storyboard-realman",
+  "titleHint": "把故事做成真人实拍质感的AI短剧：分镜技能包",
+  "priceMinor": 1990,
+  "shipping": "无需邮寄",
+  "sourcePath": "F:\\all-skill-t0\\seedance-storyboard-generator-realman",
+  "delivery": {
+    "type": "file_package",
+    "batchRef": "seedance-storyboard-v1",
+    "note": "拍下后网盘发送（聊天发链接文本）"
+  },
+  "description": "【把故事做成真人实拍质感的AI短剧】seedance-storyboard 分镜技能包\n\n写短剧不会拍？这个技能包把你的故事变成真人实拍质感、电影感的 AI 视频：从剧本、角色场景资产、分镜提示词到成片剪辑，全流程标准化。\n\n它是一套装进主流 AI 编程助手的技能包。你说一个故事或选题，AI 自动跑完「文资视剪」四阶段：冲突前置的短剧剧本（黄金三秒）、角色/场景/道具资产提示词（先锁形象防换脸）、带精确时间轴和逐字对白口型同步的分镜提示词。\n\n内置真人感电影写实指南、多风格切换（写实/二维/水墨/广告）、防呆铁律和体检清单。提示词像小说一样流畅，不堆术语，视频 AI 越少犯错。\n\n适合：短剧创作者、小说推文、带货视频、任何想把文字变成视频的人。\n\n三步装好：放进 skills 目录、配好生图生视频工具、对 AI 说一句「把这个故事做成短剧第一集」。\n\n虚拟商品，拍下后网盘发送，不退不换，介意勿拍。有问题先聊，看到都会回。"
+}
