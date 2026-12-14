@@ -1,0 +1,13 @@
+{
+  "productKey": "math-concept-film",
+  "titleHint": "会讲数学的AI动画短片工厂：math-concept-film",
+  "priceMinor": 1990,
+  "shipping": "无需邮寄",
+  "sourcePath": "F:\\all-skill-t0\\math-concept-film-main",
+  "delivery": {
+    "type": "file_package",
+    "batchRef": "math-concept-film-v1",
+    "note": "拍下后网盘发送（聊天发链接文本）；批次见 data/delivery/math-concept-film-v1/batch.json"
+  },
+  "description": "【会讲数学的AI动画短片工厂】math-concept-film 技能包\n\n你说一个概念，AI 还你一部带中文配音的动画短片：帮我讲清楚傅里叶级数、把泰勒公式做成动画、讲讲链表是什么——几分钟后你拿到一部 2~5 分钟、纸墨手账质感、中文配音、带字幕的成片，直接能发。\n\n它是什么：一套装进 AI 编程助手（主流 AI 编程助手）的技能包。AI 负责全部活：写台词、合成配音、量出每句话精确时长、按时长编排动画、渲染、自检、出片。你只负责验收，不满意指出「第几秒节奏不对」，它返工。\n\n成品长这样：\n· 纸墨手账质感，宣纸暖底墨色笔触，不是炫酷科技风\n· 中文旁白（微软云声线），不催眠\n· 标题和公式一笔一笔「写」出来，镜头会讲课\n· 数学保真：画面上每个数字都验算过\n\n适用内容：数学概念（微积分/线性代数/概率）、数据结构与算法（链表/树/哈希/排序/动态规划）、任何想讲清楚的知识点。内置数据结构领域包与体检工具。\n\n三步装好：把文件夹放进 skills 目录，pip install -r requirements.txt 一条命令装依赖（manim+语音+ffmpeg，无需 LaTeX），对 AI 说一句话即可。\n\n虚拟商品，拍下后网盘发送，不退不换，介意勿拍。有问题先聊，看到都会回。"
+}

@@ -34,6 +34,9 @@
 
 ## 步骤
 
+0. **违规词检查（强制，发布前第一道闸）**：2026-12-14 实测，含 AI 品牌名（claude/gpt/chatgpt 等）的商品文案被平台判定违规下架。任何发布/改写前必须运行：
+   `node scripts/check-listing.mjs --file data/products/<key>/info.json`
+   命中即改写（品牌名一律换成「主流 AI 编程助手」「AI 助手」等通用表述），通过后才允许填表。词表在 `data/banned-words.txt`，用户可随时追加。新发的文案同时检查话题与图片内文字。
 1. `tab create --url https://www.goofish.com/publish`（或复用已开的发布页 tab）。
 2. sync 确认登录态与表单出现；记录本次观察的关键 @eN。
 3. **上传图片**：对「添加首图」触发后选择本地文件（见 bsk-files 上传方式，实测记录补充到本节）；每张确认缩略图出现后再传下一张。

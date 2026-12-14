@@ -1,0 +1,22 @@
+# 闲鱼商品文案违规词表（一行一个，不区分大小写，可自行追加）
+# 依据 2026-12-14 实测：含 AI 品牌名的商品文案被平台判定违规下架。
+# 规则：描述/标题/话题/图片内文字 出现任意一条即不得发布，必须改写为通用表述。
+claude
+claude code
+gpt
+gpt-3
+gpt-4
+gpt-5
+chatgpt
+openai
+anthropic
+gemini
+copilot
+cursor
+deepseek
+kimi
+豆包
+文心一言
+通义千问
+manus
+midjourney
