@@ -19,7 +19,7 @@ user-invocable: true
 
 | 用户意图 | 流程 | 必读文档 |
 | --- | --- | --- |
-| 上架商品 / 发布 / 卖 xx | 发布流程 | [publish.md](references/publish.md) |
+| 上架商品 / 发布 / 卖 xx | 发布流程（默认快捷双通道：bsk 传图 + Bridge 填写，目标 seller 工作台） | [publish.md](references/publish.md) |
 | 看看有没有新消息 / 巡检消息 / 生成回复建议 | 消息巡检 | [messages.md](references/messages.md) + `data/knowledge/` |
 | 有没有新订单 / 检查发货 / 发货 | 订单巡检与交付 | [orders.md](references/orders.md) + [delivery.md](references/delivery.md) |
 | 写推广文章 / 发帖宣传商品 / 创作平台发帖 | 推广文章 | [promote.md](references/promote.md) + `data/knowledge/` |

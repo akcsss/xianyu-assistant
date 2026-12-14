@@ -17,10 +17,12 @@
 
 ## 会话与 tab
 
-- 会话隔离：`bsk session start --browser <id> --scope xianyu --json`；已有活动会话时后续命令带 `--session <id>`（未带会报 `ambiguous_implicit_session`）。
+- 会话隔离：`bsk session start --browser <id> --scope xianyu --json`；**建会话后立即 tab create 有竞态会失败（返回空），重试一次即可**。
+- 会话 id 以 `session list` 实际返回为准，勿按 scope 字段过滤（实测 scope 可能为 null）。
 - 新开页面：`bsk tab create --session <id> --url <url>`（URL 是 `--url` 参数，不是位置参数）。
 - 切换 tab：`bsk tab select <TAB_ID> --session <id>`（tab id 是位置参数）。
 - 用户标签页边界：不碰用户 tab；确需借用走 `tab borrow/return`，失败 `not_found/unknown` 先查状态，不重试借用。
+- **跨通道接力模式**：bsk 建标签+传图后，Bridge Playwright 可 `user.claimTab("chrome-tab:<id>")` 认领同一标签页填文字/点按钮——两通道操作同一 Chrome 标签页实测可行，分工见 publish.md/promote.md 默认 SOP。
 
 ## 观察与读数
 
