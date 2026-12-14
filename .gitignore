@@ -1,0 +1,14 @@
+# 运行时账本：包含你的经营数据（买家昵称、订单、巡检记录），绝对不要提交
+data/state.sqlite
+data/state.sqlite-wal
+data/state.sqlite-shm
+
+# 本地运行截图产物
+data/products/*/form-state.png
+data/products/*/published-item.png
+
+# 系统杂项
+__pycache__/
+node_modules/
+.DS_Store
+Thumbs.db

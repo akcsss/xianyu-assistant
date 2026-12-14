@@ -1,0 +1,9 @@
+{
+  "sendMode": "manual",
+  "authorizedAutoActions": [],
+  "patrol": {
+    "messagesIntervalMinutes": 60,
+    "ordersIntervalMinutes": 60
+  },
+  "note": "sendMode=manual 时所有对外动作只准备不执行；authorizedAutoActions 为显式授权的自动动作类别（如 order_deliver_send），逐类放开。"
+}
