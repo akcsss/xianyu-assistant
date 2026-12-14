@@ -1,0 +1,13 @@
+{
+  "productKey": "tikhub-api-helper",
+  "titleHint": "全网社媒数据一手掌握：TikHub API 助手技能包",
+  "priceMinor": 1990,
+  "shipping": "无需邮寄",
+  "sourcePath": "F:\\all-skill-t0\\tikhub_api_skill-main",
+  "delivery": {
+    "type": "file_package",
+    "batchRef": "tikhub-api-v1",
+    "note": "拍下后网盘发送（聊天发链接文本）；需自备 TikHub API Token"
+  },
+  "description": "【全网社媒数据一手掌握】TikHub API 助手技能包\n\n做调研、写报告、找素材、盯竞对，还在手动刷各个平台？这个技能包把 12+ 平台的公开数据接口装进你的 AI 编程助手：抖音、TikTok、小红书、B站、微博、知乎、快手、Instagram、YouTube、Twitter/X、Reddit、Lemon8。\n\n你说一句人话，AI 自动检索接口、查清参数、发起调用：查用户资料、抓视频/帖子数据、拉评论、做搜索和热榜趋势分析——支持中英文提问。\n\n内置 1067 个端点的结构化规范（OpenAPI 3.0），AI 按路径/标签精确取用，不瞎猜不浪费调用次数；配套 api_searcher/api_client 脚本，装好即用。\n\n适合：市场调研、账号分析、内容选题、竞对监控、数据报告。\n\n三步装好：放进 skills 目录、配置你的 API Token、对 AI 说「帮我查某个博主的小红书数据」即可（Token 需在 TikHub 官网自行注册）。\n\n虚拟商品，拍下后网盘发送，不退不换，介意勿拍。有问题先聊，看到都会回。"
+}
