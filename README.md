@@ -240,17 +240,21 @@ xianyu-assistant/
 │   ├── publish.md            #   上架流程（含 7 条实测硬规则）
 │   ├── messages.md           #   消息巡检 + 建议回复生成
 │   ├── orders.md             #   订单信号源（网页版限制说明）
+│   ├── delivery.md           #   交付批次体系（文件型/卡密型扩展）
+│   ├── promote.md            #   创作平台推广文章
 │   └── bsk-notes.md          #   BrowserSkill 操作要点
 ├── scripts/
 │   └── store.mjs             # 本地账本（Node 内置 SQLite，零依赖）
-└── data/                     # 运行数据（发布仓库时请加入 .gitignore）
+└── data/                     # 运行数据（state.sqlite 与 delivery/ 已被 .gitignore 排除）
     ├── settings.json         #   sendMode 等开关
     ├── state.sqlite          #   账本：巡检/会话/上架/订单/交付
     ├── knowledge/            #   知识库（可自由编辑）
     │   ├── opc-ops.md        #     商品知识库示例
     │   └── shop-faq.md       #     店铺通用 FAQ 示例
-    └── products/             #   商品草稿
-        └── opc-ops/          #     完整示例：info.json + 封面图生成源文件
+    ├── products/             #   商品草稿
+    │   └── opc-ops/          #     完整示例：info.json + 封面图生成源文件
+    └── delivery/             #   付费交付内容（git 忽略，含批次配置）
+        └── opc-ops-v1/       #     batch.json + 交付 zip
 ```
 
 ## 13. 免责声明与许可证

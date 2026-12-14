@@ -30,7 +30,7 @@
 
 ```text
 订单线索：买家 / 商品 / 通知时间 /（订单号如有）
-本地匹配：products/<key> → delivery/<batch>（剩余条数核对）
+本地匹配：products/<key> → delivery/<batch>（见 delivery.md 批次体系）
 建议动作：manual=等待人工；assist=给出应发文本；auto=发送+验证
 风险检查：退款/投诉/异常用语 → 转人工
 ```

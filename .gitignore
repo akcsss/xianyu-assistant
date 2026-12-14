@@ -3,6 +3,9 @@ data/state.sqlite
 data/state.sqlite-wal
 data/state.sqlite-shm
 
+# 付费交付内容：这是卖给买家的东西，绝不提交到公开仓库
+data/delivery/
+
 # 本地运行截图产物
 data/products/*/form-state.png
 data/products/*/published-item.png
