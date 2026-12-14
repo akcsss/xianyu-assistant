@@ -1,0 +1,13 @@
+{
+  "productKey": "redfox-api-helper",
+  "titleHint": "28类201端点：红狐数据全网社媒API助手技能包",
+  "priceMinor": 1990,
+  "shipping": "无需邮寄",
+  "sourcePath": "F:\\all-skill-t0\\redfox_api_skill-main",
+  "delivery": {
+    "type": "file_package",
+    "batchRef": "redfox-api-v1",
+    "note": "拍下后网盘发送（聊天发链接文本）；需自备红狐数据 API Key"
+  },
+  "description": "【28类201端点】红狐数据全网社媒 API 助手技能包\n\n调研一个博主要开五个平台手动翻？这个技能包把红狐数据（RedFoxHub）的 201 个端点装进你的 AI 编程助手：抖音、小红书、公众号、B站、快手、视频号、TikTok、YouTube、X、Instagram、微博、知乎、汽车与电商平台数据，外加全网热点榜、AI 搜索、图片/视频生成、素材上传、账户余额查询。\n\n你说一句人话，AI 从本地端点目录精确检索接口、查清参数与必填项、按真实请求字段发起调用——不瞎猜不浪费积分。内置检索与调用脚本，端点目录离线可用（检索不联网不消耗积分）。\n\n适合：社媒账号/作品/评论数据分析、达人筛选、热点追踪、商品数据监控、跨平台调研报告。\n\n三步装好：放进 skills 目录、配置你的红狐数据 API Key、对 AI 说「查一下这个抖音账号的数据」即可（Key 需在红狐官网自行注册）。\n\n虚拟商品，拍下后网盘发送，不退不换，介意勿拍。有问题先聊，看到都会回。"
+}

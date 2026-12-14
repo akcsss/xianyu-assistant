@@ -22,6 +22,8 @@
 
 **核心模式：所有易被吞的交互用「同一 evaluate 单元内连续 dispatch」完成，消灭观察间隙。**
 
+> **为什么必须双通道（2026-12-15 纯 Bridge 对照实验结论）**： Bridge Playwright 的 `waitForEvent("filechooser")` 不存在、locator 无 `setInputFiles`、页面沙箱无法读取本地文件——**纯 Bridge 上传三重堵死**（redfox 实测）。bsk 的 upload 是唯一可用的程序化传图路径，阶段 A 不可省略。Bridge 独占的优势是单单元连续 dispatch（ant-select/按钮点击零间隙）与快速 fill——两者互补而非冗余。
+
 1. 描述：`[contenteditable="true"]` 用 fill（信息从 info.json 读取，禁 emoji，≤1500 字）；价格 `getByPlaceholder("0.00").first().fill(...)`。
 2. 发货设置：虚拟商品点「无需邮寄」。ant radio 是隐藏 input，locator click 会超时——用 evaluate：按 label 文本找 → `input.click()`。
 3. 分类（智能识别结果可能网页版不支持，必须改为网页版支持的分类，实测「其他服务」「AI多模态内容创作」等可用）——单 evaluate 连续 dispatch：
