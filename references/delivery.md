@@ -20,13 +20,19 @@
   "status": "active",                       // active | paused | used_up
   "contents": {
     "localZip": "opc-ops-skill-v1.zip",     // 与 batch.json 同目录
-    "netdiskUrl": "https://...",            // 卖家上传网盘后填入
+    "netdiskUrl": "https://...",            // 分享链接（zip 或文件夹版）
     "netdiskCode": "提取码（如有）",
+    "folderShareUrl": "https://...",        // 可选：未压缩文件夹浏览版链接
+    "folderShareCode": "提取码",
     "note": "..."
   }
 }
 ```
 
+- **交付形态（2026-12-15 定版，两种并存）**：
+  1. **zip 整包**：一次性下载，适合拿到就装的用户；
+  2. **未压缩文件夹直传 + 文件夹分享**（推荐，卖家友好）：`upload --file-path <源仓库目录>` 递归直传，分享文件夹 FID——买家在网盘可逐个浏览文件，**卖家可随时在网盘里直接修改内容，改完即时生效无需重新分享**。实测：lego 文件夹直传 21 个文件成功，文件夹分享链接正常。
+  - 文件夹版查找 FID 用 `browse --parent-fid <上级FID>`（search 对文件夹可能检索不到）。
 - **打包范围铁律（2026-12-15 教训）**：zip 只含 **skill 本体目录**（源仓库的 `.claude/skills/<name>/` 内容，或根目录 SKILL.md 所在层），**不含示例素材/文档等仓库杂物**——曾有仓库整体打包出 217MB 的错误交付物。打包前核对：解包后第一层应有 SKILL.md。
 - 批次目录与 zip 本体**绝不提交 git**（.gitignore 已排除 `data/delivery/`）——那是付费内容；
 - 商品绑定：`data/products/<key>/info.json` 的 `delivery.batchRef` 指向批次；
