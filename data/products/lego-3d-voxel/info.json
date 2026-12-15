@@ -1,0 +1,13 @@
+{
+  "productKey": "lego-3d-voxel",
+  "titleHint": "3D模型变乐高：逐层切片积木化技能包",
+  "priceMinor": 1990,
+  "shipping": "无需邮寄",
+  "sourcePath": "F:\\all-skill-t0\\lego-3d-voxel-main",
+  "delivery": {
+    "type": "file_package",
+    "batchRef": "lego-3d-voxel-v1",
+    "note": "拍下后网盘发送（聊天发链接文本）；依赖 numpy + pillow"
+  },
+  "description": "【把3D模型真的切成乐高】lego-3d-voxel 逐层积木化技能包\n\n想要「把这个模型用乐高搭出来」？这个技能包把 3D 模型（GLB/GLTF）真的按层切开：每层按切片铺砖、逐层叠加，颜色取自模型自带贴图——外形、空腔、朝向忠实于原作，件数不设上限。\n\n两条路线按需选择：有模型文件走切片主线（几何与颜色只来自模型本身）；只有体素风/像素风参考图则程序化生成，逐格写死不用随机数。\n\n自包含设计：15 色色板、颜色归并表（材质分组）、解析器、洪泛、去噪全部内置在一个脚本里，只要求 numpy + pillow 两个依赖。产出单一 volume.json 文件，自带装配模板与校验渲染器。\n\n适合：3D 建模师、乐高爱好者、玩具设计、像素/体素创作者、想要把任何模型变成可搭建积木方案的人。\n\n三步装好：放进 skills 目录、pip 安装 numpy+pillow、对 AI 说「把这个模型用乐高搭出来，一层一层」。\n\n虚拟商品，拍下后网盘发送，不退不换，介意勿拍。有问题先聊，看到都会回。"
+}
